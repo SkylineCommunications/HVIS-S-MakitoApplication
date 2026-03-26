@@ -2,9 +2,9 @@
 
 ## About
 
-The Haivision Makito application is designed to seamlessly integrate with the **Makito X4 Platform**, enhancing the functionality of both the **Makito X4 Encoder** and **Makito X4 Decoder**. This intuitive app provides a user-friendly interface for monitoring and managing your Makito X4 devices, offering clear and insightful visualizations of the system's status.
+The **Haivision Makito application** is designed to seamlessly integrate with the **Makito X4 Platform**, enhancing the functionality of both the **Makito X4 Encoder** and **Makito X4 Decoder**. This intuitive app provides a user-friendly interface for monitoring and managing your Makito X4 devices, offering clear and insightful visualizations of the system's status.
 
-With real-time data displays, the app offers an in-depth view of key performance metrics, including signal strength, encoding/decoding rates, and other important statistics. This makes it easier for users to manage their video workflows, troubleshoot any issues, and ensure optimal performance. Whether you're streaming live events or working with high-quality video productions, the Makito app helps you stay on top of every detail, providing both a streamlined experience and valuable insights at your fingertips.
+With real-time data displays, the app offers an in-depth view of key performance metrics, including signal strength, encoding/decoding rates, and other important statistics. This makes it easier for users to manage their video workflows, troubleshoot any issues, and ensure optimal performance. Whether you are streaming live events or working with high-quality video productions, the Makito app helps you stay on top of every detail, providing both a streamlined experience and valuable insights at your fingertips.
 
 ![Haivision Makito Overview Page](./Images/OverviewPage.png)
 
@@ -36,9 +36,9 @@ Additionally, you can monitor specific streams and their associated A/V encoders
 
 ### Decoders
 
-The third page is dedicated to Makito decoders, following the same structure as the encoder page.
+The third page is dedicated to Makito decoders, following the same structure as the encoders page.
 
-You can select a specific decoder and start or stop an encoder directly from within the app. The page also displays the active decoder load.
+You can select a specific decoder and start or stop a decoder directly from within the app. The page also displays the active decoder load.
 
 Additionally, you can choose a stream and view the associated decoder and source. From there, you can load a trend chart for detailed monitoring.
 
